@@ -1,0 +1,12 @@
+{
+  "name": "qrdrop",
+  "version": "1.0.0",
+  "description": "Scan a QR code and move text and files between your phone and PC. Peer-to-peer, no upload, no account.",
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "devDependencies": { "peerjs": "1.5.4", "qrcode-generator": "1.4.4" },
+  "license": "MIT",
+  "author": "Shriful (https://shriful.tech)",
+  "repository": { "type": "git", "url": "git+https://github.com/Shri7ul/qrdrop.git" },
+  "keywords": ["webrtc", "file-transfer", "qr-code", "airdrop", "peerjs", "localsend-alternative"]
+}
